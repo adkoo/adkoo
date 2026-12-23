@@ -46,3 +46,7 @@ More on [Google Scholar](https://scholar.google.com/citations?user=pcsEbHgAAAAJ)
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/adi-hanuka/)
 - 📧 hanukaadi@gmail.com
+
+---
+
+![Profile views](https://komarev.com/ghpvc/?username=adkoo&style=pixel)
