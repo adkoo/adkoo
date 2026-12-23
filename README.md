@@ -49,4 +49,4 @@ More on [Google Scholar](https://scholar.google.com/citations?user=pcsEbHgAAAAJ)
 
 ---
 
-![Profile views](https://komarev.com/ghpvc/?username=adkoo&style=pixel)
+![Profile views](https://komarev.com/ghpvc/?username=adkoo&style=flat&color=blueviolet&label=Profile+views)
