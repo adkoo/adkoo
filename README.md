@@ -5,6 +5,12 @@
 ⚛️ **Physicist turned AI researcher** · formerly SLAC National Accelerator Laboratory, Stanford
 📍 Haifa, Israel
 
+<p>
+  <a href="https://www.gehealthcare.com/"><img src="https://avatars.githubusercontent.com/u/29702469?s=96&v=4" height="48" alt="GE HealthCare" title="GE HealthCare"></a>&nbsp;&nbsp;
+  <a href="https://www.eikontx.com/"><img src="https://avatars.githubusercontent.com/u/56323186?s=96&v=4" height="48" alt="Eikon Therapeutics" title="Eikon Therapeutics"></a>&nbsp;&nbsp;
+  <a href="https://www6.slac.stanford.edu/"><img src="https://avatars.githubusercontent.com/u/16196854?s=96&v=4" height="48" alt="SLAC National Accelerator Laboratory" title="SLAC National Accelerator Laboratory"></a>
+</p>
+
 ---
 
 ## 🚀 About me
