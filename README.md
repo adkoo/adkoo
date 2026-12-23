@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Adi Hanuka
 
-🧠 **Chief AI Officer, Molecular Imaging** @ GE HealthCare
-💊 **Built the AI team** @ Eikon Therapeutics (drug discovery)
-⚛️ **Physicist turned AI researcher** · formerly SLAC National Accelerator Laboratory, Stanford
+🧠 **Chief AI Officer, Molecular Imaging** @ GE HealthCare<br>
+💊 **Built the AI team** @ Eikon Therapeutics (drug discovery)<br>
+⚛️ **Physicist turned AI researcher** · formerly SLAC National Accelerator Laboratory, Stanford<br>
 📍 Haifa, Israel
 
 <p>
