@@ -33,6 +33,7 @@ My work focuses on:
 | [**medgemma2-nuclear-medicine**](https://github.com/adkoo/medgemma2-nuclear-medicine) | Zero-shot test of Google's MedGemma 2 on whole-body FDG PET and cardiac SPECT, run locally on a MacBook and scored against radiologist reports |
 | [**Bayesian-optimization-using-Gaussian-Process**](https://github.com/adkoo/Bayesian-optimization-using-Gaussian-Process) | Plug-and-play Bayesian optimization for particle accelerators: real machines, simulations, surrogate models |
 | [**SpectralVD**](https://github.com/adkoo/SpectralVD) | Spectral virtual diagnostic for predicting electron-beam properties at LCLS, SLAC ([Scientific Reports, 2021](https://www.nature.com/articles/s41598-021-82473-0)) |
+| [**Virtual-Diagnostics**](https://github.com/adkoo/Virtual-Diagnostics) | Neural-network and Bayesian virtual diagnostics with uncertainty, predicting electron-beam phase space from spectral data at LCLS, LCLS-II and FACET-II |
 | [**GP_Hyper_opt**](https://github.com/adkoo/GP_Hyper_opt) | TensorFlow GP hyperparameter training compared against sklearn and GPy |
 
 > Personal research repos. Nothing here is for clinical use, and views are my own.
