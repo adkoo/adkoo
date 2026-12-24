@@ -16,7 +16,7 @@
 ## 🚀 About me
 
 I'm passionate about bridging AI, physics and data science to drive real impact in scientific research and healthcare.
-A physicist at heart, I measure carefully, quantify uncertainty, and test models on data they've never seen.
+A physicist at heart, I measure carefully, quantify uncertainty, and test thoroughly.
 
 My work focuses on:
 - **AI for molecular imaging** (PET, SPECT)
